@@ -1,3 +1,5 @@
+
+
 # MG Car Club - AWS Backend Infrastructure
 
 A serverless AWS backend system for managing MG Car Club event registrations, specifically designed for the **MG Jamboree 2025: Cars in Paradise** event. This infrastructure provides a complete form submission pipeline with secure data storage, real-time notifications, and payment processing integration.
@@ -44,6 +46,7 @@ mgcarclub/
 │   ├── jamboree_form.html            # Main registration form with PayPal integration
 │   ├── api_test.html                 # API testing interface (v1)
 │   ├── api_test_v2.html              # Enhanced API testing interface
+│   ├── api_test_eventsignup.html     # Event signup API testing interface
 │   ├── index.html                    # Landing page
 │   └── secrets.js                    # API configuration (not committed)
 ├── infra/                            # AWS CloudFormation infrastructure
